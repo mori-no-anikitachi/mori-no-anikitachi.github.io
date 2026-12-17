@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>C109s on 森の兄貴たち</title>
+    <link>https://mori-no-anikitachi.github.io/c109/</link>
+    <description>Recent content in C109s on 森の兄貴たち</description>
+    <generator>Hugo</generator>
+    <language>ja-jp</language>
+    <lastBuildDate>Thu, 17 Dec 2026 18:25:22 +0530</lastBuildDate>
+    <atom:link href="https://mori-no-anikitachi.github.io/c109/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>C109 2日目東U-37bで頒布します</title>
+      <link>https://mori-no-anikitachi.github.io/c109/notice/</link>
+      <pubDate>Thu, 17 Dec 2026 18:25:22 +0530</pubDate>
+      <guid>https://mori-no-anikitachi.github.io/c109/notice/</guid>
+      <description>&lt;h4 id=&#34;日時サークル情報&#34;&gt;日時・サークル情報&lt;/h4&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;C109 2日目 2026/12/30(水) &lt;br&gt;&#xA;東U-37b「森の兄貴たち」&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;h4 id=&#34;頒布情報&#34;&gt;頒布情報&lt;/h4&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;新刊「&lt;a href=&#34;../../c109/main&#34;&gt;森久保乃々とはじめる 論理回路基礎&lt;/a&gt;」 &lt;br&gt;&#xA;¥500&lt;/p&gt;&#xA;&lt;p&gt;既刊「&lt;a href=&#34;../../c108/main&#34;&gt;秦谷美鈴と学ぶ React入門&lt;/a&gt;」 &lt;br&gt;&#xA;¥1,500&lt;/p&gt;&#xA;&lt;p&gt;既刊「&lt;a href=&#34;../../c107/main&#34;&gt;葛城リーリヤのための Whitespace&lt;/a&gt;」 &lt;br&gt;&#xA;¥1,000&lt;/p&gt;&#xA;&lt;p&gt;既刊「&lt;a href=&#34;../../c106/main&#34;&gt;月村手毬とはじめる Git &amp;amp; Github&lt;/a&gt;」 &lt;br&gt;&#xA;¥1,000&lt;/p&gt;&#xA;&lt;p&gt;既刊「&lt;a href=&#34;../../c104/main&#34;&gt;森久保乃々とはじめるアセンブリ言語&lt;/a&gt;」 &lt;br&gt;&#xA;¥1,000&lt;/p&gt;&lt;/blockquote&gt;</description>
+    </item>
+    <item>
+      <title>森久保乃々とはじめる 論理回路基礎</title>
+      <link>https://mori-no-anikitachi.github.io/c109/main/</link>
+      <pubDate>Thu, 17 Dec 2026 18:25:22 +0530</pubDate>
+      <guid>https://mori-no-anikitachi.github.io/c109/main/</guid>
+      <description>&lt;h4 id=&#34;内容&#34;&gt;内容&lt;/h4&gt;&#xA;&lt;p&gt;&lt;code&gt;アイドルマスターシンデレラガールズ&lt;/code&gt;に登場するキャラクター&lt;code&gt;森久保乃々&lt;/code&gt;が、論理回路の基礎に挑戦する。&#xA;『森久保乃々とはじめるアセンブリ言語』の続編として、オープンソースの論理回路シミュレータ&lt;code&gt;wiRedPanda&lt;/code&gt;で実際に手を動かしながら、論理ゲートから順序回路までを学んでいく。&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;まえがき/はじめに &lt;br&gt;&#xA;プロローグ &lt;br&gt;&#xA;第1章「wiRedPandaを準備しよう」&lt;br&gt;&#xA;第2章「基本的な論理ゲートに触れよう」&lt;br&gt;&#xA;第3章「ド・モルガンの法則」&lt;br&gt;&#xA;第4章「グレイコードとカルノー図」&lt;br&gt;&#xA;第5章「半加算器と全加算器を作ろう」&lt;br&gt;&#xA;第6章「順序回路を作ろう」&lt;br&gt;&#xA;第7章「演習：答えはwebにて」&lt;br&gt;&#xA;第8章「エピローグ」&lt;br&gt;&#xA;あとがき/さいごに&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;h4 id=&#34;頒布情報&#34;&gt;頒布情報&lt;/h4&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;C109 2026/12/30(水) &lt;br&gt;&#xA;東7 U37b「森の兄貴たち」&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;h4 id=&#34;回路図データ演習の解答&#34;&gt;回路図データ・演習の解答&lt;/h4&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;回路図データと演習の解答は、こちらで公開予定です。準備ができるまで今しばらくお待ちください。&lt;/p&gt;&lt;/blockquote&gt;</description>
+    </item>
+  </channel>
+</rss>

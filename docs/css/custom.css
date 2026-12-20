@@ -27,3 +27,46 @@
     padding-right: 5%;
   }
 }
+
+/* 取り置き受付のお知らせ */
+.torioki-notice {
+  padding: 14px 18px;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+}
+
+.torioki-notice p {
+  margin: 0;
+}
+
+.torioki-notice-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+}
+
+.torioki-notice-badge {
+  padding: 5px 20px;
+  border-radius: 999px;
+  background-color: #e01557;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.torioki-notice-deadline {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.torioki-notice .torioki-notice-sub {
+  margin-top: 6px;
+  color: #555555;
+  font-size: 14px;
+}
+
+.torioki-notice-sub i {
+  color: #e01557;
+}

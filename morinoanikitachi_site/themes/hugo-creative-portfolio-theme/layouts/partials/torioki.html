@@ -1,0 +1,38 @@
+{{/*
+   * 取り置きのお知らせ。内容は config.toml の [[params.torioki]] で設定する
+   *   show         : false で非表示
+   *   accepting    : true = 依頼受付中 / false = 受付終了（〆切は出さず、受け取り方法を強調）
+   *   deadlineDate : 〆切日 (YYYY-MM-DD)。曜日は自動で付く
+   *   deadlineTime : 〆切時刻 (HH:MM, 日本時間)
+   *   eventName    : 見出しに出すイベント名
+   *   eventURL     : 取り置きサイトのURL
+   *   eventImage   : 取り置きサイトのOGP画像のURL（省略すると画像なし）
+   */}}
+{{- $weekdays := slice "日" "月" "火" "水" "木" "金" "土" }}
+{{- $items := where (default slice site.Params.torioki) "show" true }}
+{{- if $items }}
+<h1 style="margin-bottom:5px;"> 取り置き </h1>
+{{- range $items }}
+<div class="torioki-heading">
+  <h4>{{ .eventName }}</h4>
+  <span class="torioki-credit">Created by <a href="https://twitter.com/olonmol">こじ@olonmol</a></span>
+</div>
+<div class="box-masonry torioki-card">
+  <div class="torioki-notice">
+    <p class="torioki-notice-main">
+      {{- if .accepting }}
+      <span class="torioki-notice-badge">依頼受付中</span>
+      <span class="torioki-notice-deadline">〆切 <time datetime="{{ .deadlineDate }}T{{ .deadlineTime }}+09:00">{{ time.Format "2006/01/02" .deadlineDate }}({{ index $weekdays (time.AsTime .deadlineDate).Weekday }}) {{ .deadlineTime }}</time></span>
+      {{- else }}
+      <span class="torioki-notice-badge torioki-notice-badge-closed">受付終了</span>
+      {{- end }}
+    </p>
+    <p class="torioki-notice-sub{{ if not .accepting }} torioki-notice-sub-strong{{ end }}">受け取り方法は、専用サイト右上の <i class="fa-regular fa-question-circle" role="img" aria-label="はてなマーク"></i> <span style="display:inline-block;">からご確認ください。</span></p>
+    <p class="torioki-link"><a href="{{ .eventURL }}" target="_blank" rel="noopener">取り置きサイトを開く <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></p>
+  </div>
+  {{- with .eventImage }}
+  <div class="torioki-image"><img src="{{ . }}" width="1200" height="630" alt=""></div>
+  {{- end }}
+</div>
+{{- end }}
+{{- end }}

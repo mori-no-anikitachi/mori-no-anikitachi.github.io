@@ -8,6 +8,15 @@ disqusShortname = ""
 googleAnalytics = ""
 disableKinds = ['taxonomy', 'term']
 
+# /c109/ や /onlinestore/ のような、中身のないフォルダ直下のページを生成しない
+# （/c109/main/ などの記事と、/about/ /contact/ は生成される）
+[[cascade]]
+  [cascade.build]
+    render = 'never'
+  [cascade.target]
+    kind = 'section'
+    path = '{/c[0-9]*,/onlinestore}'
+
 [params]
   # Style options: default (pink), blue, green, pink, red, sea, violet
   # Use custom.css for your custom styling
@@ -33,6 +42,17 @@ disableKinds = ['taxonomy', 'term']
      # - you're done. Happy mailing!
   email = "mori.no.anikitachi@gmail.com"
   formspreeID = "xknyeakr"
+
+  [[params.torioki]]
+    show = true
+    accepting = true
+    deadlineDate = "2026-12-28"
+    deadlineTime = "23:59"
+    eventName = "C109"
+    eventURL = "https://mori-no-torioki.link/"
+    eventImage = "https://mori-no-torioki.link/ogp.png"
+
+  
 
     # Optional Matomo analytics (formerly piwik)
       # [params.analytics.matomo]
@@ -79,6 +99,7 @@ disableKinds = ['taxonomy', 'term']
   [params.seo]
     CommonKeywords ="アイマス,技術,コミケ,技術本,プログラミング,情報,アイドルマスター,学園アイドルマスター,シンデレラガールズ,デレマス,デレステ,コミックマーケット,Comic market"
     [params.seo.EventKeywords]
+      C109 =  "C109,論理回路,デジタル回路,論理ゲート,カルノー図,加算器,順序回路,wiRedPanda,森久保乃々"
       C108 =  "C108,React,Web開発,TailwindCSS,倉本千奈,秦谷美鈴"
       C107 =  "C107,Whitespace,葛城リーリヤ,有村麻央"
       C106 =  "C106,Git,GitHub,月村手毬,花海咲季"

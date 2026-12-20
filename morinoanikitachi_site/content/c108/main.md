@@ -9,6 +9,7 @@ IsSummaryLargeImage = true
 EventDescription = "初版：C108(2026/08/16)"
 EventName = "C108"
 Description = "秦谷美鈴とReactに触れてみよう。"
+OnlineShopLink = "https://artifactnoise.stores.jp/items/6aafc56d71f7de9f21f4b1fa"
 weight = 1
 isBook = true
 isMenu = false

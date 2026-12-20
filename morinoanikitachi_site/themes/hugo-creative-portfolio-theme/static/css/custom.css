@@ -28,12 +28,54 @@
   }
 }
 
-/* 取り置き受付のお知らせ */
+/* 取り置き受付のお知らせ（カードの影や余白は Books / News と同じ .box-masonry を使う） */
+.torioki-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 12px;
+  margin-bottom: 10px;
+}
+
+.torioki-heading h4 {
+  margin: 0;
+}
+
+.torioki-credit {
+  color: #555555;
+  font-size: 14px;
+}
+
 .torioki-notice {
-  padding: 14px 18px;
-  background-color: #ffffff;
-  border: 1px solid #dddddd;
-  border-radius: 6px;
+  padding: 15px 20px;
+}
+
+/* 取り置きサイトのOGP画像（切り取らずに全体を表示する） */
+.torioki-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* PC ではOGP画像（左）とお知らせ（右）を横に並べる */
+@media (min-width: 1200px) {
+  .torioki-card {
+    display: flex;
+    align-items: center;
+  }
+
+  .torioki-notice {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 15px 20px 15px 30px;
+  }
+
+  .torioki-image {
+    order: -1;
+    flex: 0 0 auto;
+    width: 45%;
+    max-width: 440px;
+  }
 }
 
 .torioki-notice p {
@@ -49,11 +91,14 @@
 
 .torioki-notice-badge {
   padding: 5px 20px;
-  border-radius: 999px;
   background-color: #e01557;
   color: #ffffff;
   font-size: 20px;
   font-weight: 700;
+}
+
+.torioki-notice-badge-closed {
+  background-color: #555555;
 }
 
 .torioki-notice-deadline {
@@ -67,6 +112,28 @@
   font-size: 14px;
 }
 
+.torioki-notice .torioki-notice-sub-strong {
+  margin-top: 10px;
+  color: #000000;
+  font-size: 18px;
+  font-weight: 700;
+}
+
 .torioki-notice-sub i {
   color: #e01557;
+}
+
+.torioki-notice .torioki-link {
+  margin-top: 12px;
+  font-weight: 700;
+}
+
+/* リンクの当たり判定をカード全体に広げる（基準は .box-masonry の position: relative） */
+.torioki-link a::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
 }

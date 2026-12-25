@@ -46,7 +46,7 @@ disableKinds = ['taxonomy', 'term']
   [[params.torioki]]
     show = true
     accepting = true
-    deadlineDate = "2026-12-28"
+    deadlineDate = "2026-12-29"
     deadlineTime = "23:59"
     eventName = "C109"
     eventURL = "https://mori-no-torioki.link/"

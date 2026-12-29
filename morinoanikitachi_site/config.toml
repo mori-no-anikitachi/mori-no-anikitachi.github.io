@@ -45,7 +45,7 @@ disableKinds = ['taxonomy', 'term']
 
   [[params.torioki]]
     show = true
-    accepting = true
+    accepting = false
     deadlineDate = "2026-12-29"
     deadlineTime = "11:59くらい"
     eventName = "C109"

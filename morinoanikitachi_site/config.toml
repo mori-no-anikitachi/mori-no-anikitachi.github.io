@@ -44,7 +44,7 @@ disableKinds = ['taxonomy', 'term']
   formspreeID = "xknyeakr"
 
   [[params.torioki]]
-    show = true
+    show = false
     accepting = false
     deadlineDate = "2026-12-29"
     deadlineTime = "11:59くらい"
